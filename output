@@ -1,0 +1,177 @@
+PS C:\Users\nathi\OneDrive\Desktop\parking management system> python -u "c:\Users\nathi\OneDrive\Desktop\parking management system\main.py"
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 1
+Enter vehicle number: tn56ab1265
+Enter vehicle type (CAR/BIKE): bike
+
+Vehicle parked successfully!
+Vehicle number: TN56AB1265
+Vehicle type: BIKE
+Allocated slot: B02
+Entry time: 17-12-2026 11:58:44
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 2
+Enter vehicle number: TN35AN7896
+
+========== PARKING RECEIPT ==========
+Vehicle number: TN35AN7896
+Vehicle type: CAR
+Parking slot: C02
+Entry time: 17-12-2026 11:46:31
+Exit time: 17-12-2026 11:59:09
+Duration: 0:12:38.594280
+Charged hours: 1
+Parking fee: Rs. 30
+=====================================
+Parking slot released successfully!
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 3
+Enter vehicle number: TN35AN7896
+Vehicle not found!
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 3
+Enter vehicle number: TN56AB1265  
+
+========== VEHICLE FOUND ==========
+Vehicle Number: TN56AB1265
+Vehicle Type: BIKE
+Parking Slot: B02
+Entry Time: 17-12-2026 11:58:44
+===================================
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 4
+
+========== CAR PARKING ==========
+C01 : Free
+C02 : Free
+C03 : Free
+C04 : Free
+C05 : Free
+C06 : Free
+C07 : Free
+C08 : Free
+C09 : Free
+C10 : Free
+C11 : Free
+C12 : Free
+C13 : Free
+C14 : Free
+C15 : Free
+C16 : Free
+C17 : Free
+C18 : Free
+C19 : Free
+C20 : Free
+
+========== BIKE PARKING ==========
+B01 : Occupied
+B02 : Occupied
+B03 : Free
+B04 : Free
+B05 : Free
+B06 : Free
+B07 : Free
+B08 : Free
+B09 : Free
+B10 : Free
+B11 : Free
+B12 : Free
+B13 : Free
+B14 : Free
+B15 : Free
+B16 : Free
+B17 : Free
+B18 : Free
+B19 : Free
+B20 : Free
+B21 : Free
+B22 : Free
+B23 : Free
+B24 : Free
+B25 : Free
+B26 : Free
+B27 : Free
+B28 : Free
+B29 : Free
+B30 : Free
+
+========== PARKING SUMMARY ==========
+Total slots: 50
+Occupied slots: 2
+Free slots: 48
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 5
+
+========== DAILY COLLECTION ==========
+Date: 17-12-2026
+
+CAR DETAILS
+Vehicles: 4
+Collection: Rs. 180
+
+BIKE DETAILS
+Vehicles: 2
+Collection: Rs. 25
+
+TOTAL VEHICLES: 6
+TOTAL COLLECTION: Rs. 205
+======================================
+
+========== MALL PARKING SYSTEM ==========
+1. Vehicle Entry
+2. Vehicle Exit
+3. Search Vehicle
+4. Display Slot Status
+5. Daily Collection
+6. Exit Program
+
+Enter your choice: 6
+Thank you for using Mall Parking System!
